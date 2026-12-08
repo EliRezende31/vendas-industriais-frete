@@ -27,6 +27,8 @@ Comparação do frete por tonelada entre regiões e modais. A tabela também mos
 
 Fluxo utilizado: **PostgreSQL → CSV → Power BI Desktop**. Nesta versão, a atualização é manual: uma nova exportação substitui o CSV de entrada.
 
+As consultas da base do painel, conferência dos totais, evolução mensal e diagnóstico por modal estão em [`sql/analise_frete.sql`](sql/analise_frete.sql).
+
 ## Regras e conferências
 
 | Indicador | Como foi calculado |
