@@ -18,6 +18,12 @@ Comparação do frete por tonelada entre regiões e modais. A tabela também mos
 
 ![Diagnóstico: comparação em reais por tonelada por região e modal](diagnostico-frete.png)
 
+## Abrir o painel interativo
+
+Baixe [`analise_frete_portfolio.pbix`](analise_frete_portfolio.pbix) e abra no **Power BI Desktop**. Os dados fictícios já estão no arquivo: você pode explorar os filtros e inspecionar as medidas DAX e o modelo sem atualizar a fonte. Suas alterações ficam na sua cópia local.
+
+Para atualizar os dados em outro computador, baixe também [`vendas_industriais_ficticias.csv`](vendas_industriais_ficticias.csv). No Power Query, abra a consulta `base_painel_frete`, edite a etapa **Origem** para apontar para o CSV baixado e clique em **Fechar e aplicar**. Sem filtros, o painel deve mostrar **168.614,600 t**, **R$ 34.835.116,44** em vendas líquidas e **15,87%** de peso do frete.
+
 ## Como o projeto foi construído
 
 1. **Python:** conferência do CSV original, da quantidade de itens e de notas distintas e da chave composta número da nota + número do item.
